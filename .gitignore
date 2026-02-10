@@ -1,0 +1,11 @@
+.venv/
+/.venv
+/build
+/dist
+
+
+.idea
+/.idea
+
+__pycache__
+.pytest_cache

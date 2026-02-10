@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>OpenPDF_ico.ico</file>
+    <file>OpenPDFico.ico</file>
+    <file>check.png</file>
+  </qresource>
+</RCC>
